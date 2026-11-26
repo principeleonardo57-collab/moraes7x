@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moraes7x</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: #000000;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+
+        .container {
+            text-align: center;
+            width: 100%;
+            max-width: 420px;
+        }
+
+        .foto-container {
+            width: 160px;
+            height: 160px;
+            margin: 0 auto 30px;
+            border-radius: 50%;
+            border: 4px solid #22c55e;
+            box-shadow: 0 0 20px #22c55e;
+            overflow: hidden;
+        }
+
+        .foto {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        h1 {
+            color: #22c55e;
+            font-size: 3.5rem;
+            font-weight: 900;
+            margin-bottom: 15px;
+            text-shadow: 0 0 15px rgba(34, 197, 94, 0.6);
+        }
+
+        .descricao {
+            color: #9ca3af;
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 50px;
+        }
+
+        .redes {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+
+        .botao-rede {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            border: 3px solid #22c55e;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            background: #000;
+            box-shadow: 0 0 15px rgba(34, 197, 94, 0.3);
+        }
+
+        .botao-rede:hover {
+            background: #22c55e;
+            box-shadow: 0 0 25px #22c55e;
+            transform: scale(1.05);
+        }
+
+        .botao-rede svg {
+            width: 38px;
+            height: 38px;
+            fill: #22c55e;
+            transition: fill 0.3s ease;
+        }
+
+        .botao-rede:hover svg {
+            fill: #000;
+        }
+
+        .links-titulo {
+            color: #4b5563;
+            font-size: 0.95rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 25px;
+        }
+
+        .links-adicionais {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-bottom: 40px;
+            width: 100%;
+        }
+
+        .link-item {
+            background: rgba(34, 197, 94, 0.05);
+            border: 1px solid #22c55e;
+            border-radius: 12px;
+            padding: 18px 20px;
+            color: #22c55e;
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .link-item:hover {
+            box-shadow: 0 0 15px rgba(34, 197, 94, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="foto-container">
+            <img src="https://cdn.discordapp.com/attachments/1574398390446588045/1575657697347641355/Screenshot_20261126_202120_Dola.jpg?ex=6b0a1515&is=6b08c395&hm=35c02a6ffde7a73b4e861af0ebd59e6d048161125c1a8e91a374cd97d000ea1a&" alt="Moraes7x" class="foto">
+        </div>
+
+        <h1>Moraes7x</h1>
+
+        <p class="descricao">
+            Aqui você encontra todas as minhas redes sociais, conteúdos e novidades. Acompanha meu dia a dia, projetos e tudo que eu compartilho online ✌️
+        </p>
+
+        <div class="redes">
+            <!-- TikTok - Ícone padrão simples -->
+            <a href="https://www.tiktok.com/@_trem790?_r=1&_t=ZS-9Bjsn4KMBq1" target="_blank" class="botao-rede">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.87 2.87 0 0 1 .89.14V9.24a4.87 4.87 0 0 0-.89-.08 4.86 4.86 0 0 0 0 9.72 4.86 4.86 0 0 0 4.86-4.86V8.91a6.78 6.78 0 0 0 3 5.51v-3.3a3.38 3.38 0 0 1-1-.22 3.44 3.44 0 0 1-2.4-3.29V6.69h3.65a4.84 4.84 0 0 0 1.35-3.44V0h-3.45v3.34a1.45 1.45 0 0 1-1.45 1.45v3.3a4.83 4.83 0 0 0 2.4-.63 4.85 4.85 0 0 0 2.31-4.11V0h3.45v3.34a6.78 6.78 0 0 0 3 5.51v3.3a3.34 3.34 0 0 1-1.35.22 3.38 3.38 0 0 1-2.4-3.29v-2.39h3.45z"/>
+                </svg>
+            </a>
+            <!-- YouTube -->
+            <a href="https://www.youtube.com/@Moraes.7x" target="_blank" class="botao-rede">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                </svg>
+            </a>
+        </div>
+
+        <div class="links-titulo">Links Adicionais</div>
+
+        <div class="links-adicionais">
+            <a href="https://discord.gg/freefireold" target="_blank" class="link-item">𝐌𝐄𝐌𝐎𝐑𝐘 𝐎𝐋𝐃</a>
+            <a href="https://discord.gg/FDfcV3979" target="_blank" class="link-item">𝐅𝐀𝐌𝐈́𝐋𝐈𝐀 𝐌𝐎𝐑𝐀𝐄𝐒𝟕𝐗</a>
+        </div>
+    </div>
+</body>
+</html>
